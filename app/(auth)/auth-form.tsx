@@ -22,7 +22,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
   const [errorMessage, setErrorMessage] = useState("");
   const [successMessage, setSuccessMessage] = useState("");
 
-  const callbackUrl = searchParams.get("callbackUrl") || "/home";
+  const callbackUrl = searchParams.get("callbackUrl") || "/";
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -48,7 +48,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
         const displayName =
           result.data?.user?.full_name || fullName.trim() || "player";
-        const welcomeText = `Welcome to TurfZone, ${displayName}!`;
+        const welcomeText = `Welcome to Turfr, ${displayName}!`;
         setSuccessMessage("Account created successfully! Taking you to the game...");
         toast.success(welcomeText);
 

@@ -1,4 +1,4 @@
-# TurfZone typefaces
+# Turfr typefaces
 
 Self-hosted WOFF2 files downloaded from Fontshare:
 

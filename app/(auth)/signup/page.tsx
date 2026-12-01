@@ -4,9 +4,9 @@ import { Suspense } from "react";
 import { AuthForm } from "../auth-form";
 
 export const metadata: Metadata = {
-  title: "Sign up — TurfZone",
+  title: "Sign up — Turfr",
   description:
-    "Join TurfZone to find your next football pitch or give your turf a home.",
+    "Join Turfr to find your next football pitch or give your turf a home.",
 };
 
 export default function SignupPage() {
@@ -30,7 +30,7 @@ export default function SignupPage() {
       <section className="auth-panel" aria-labelledby="signup-form-heading">
         <h2 id="signup-form-heading">Join the game.</h2>
         <p className="auth-panel-description">
-          Let’s get you started with TurfZone.
+          Let’s get you started with Turfr.
         </p>
         <Suspense fallback={<div className="auth-message">Loading form...</div>}>
           <AuthForm mode="signup" />

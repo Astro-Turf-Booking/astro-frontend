@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "goey-toast/styles.css";
 import "./globals.css";
@@ -19,8 +19,14 @@ const zodiak = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "TurfZone — Good grounds. Great games.",
-  description: "Find your next football pitch. TurfZone connects players with local turfs and helps turf owners manage their pitches, availability, and bookings.",
+  title: "Turfr — Good grounds. Great games.",
+  description: "Find your next football pitch. Turfr connects players with local turfs and helps turf owners manage their pitches, availability, and bookings.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -18,16 +18,21 @@ export default function Home() {
           <a href="#how-it-works">How it works</a>
         </nav>
         <div className="header-actions">
-          <Link href="/login" className="header-login">Log in</Link>
-          <Link href="/signup" className="button button-green header-signup">Sign up</Link>
+          <Link
+            href="/signup"
+            className="inline-block rounded-3xl bg-[#234735] px-4 py-2.5 text-sm font-medium !text-white transition-colors hover:bg-[#1a3727] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#234735] focus-visible:ring-offset-2"
+          >
+            Sign in
+          </Link>
         </div>
       </header>
+
+
+
       <main id="main">
         <section className="hero wrap" aria-labelledby="hero-heading">
           <div className="hero-copy">
-            <p className="eyebrow">
-              LESS PLANNING. MORE PLAYING.
-            </p>
+            <p className="eyebrow">LESS PLANNING. MORE PLAYING.</p>
             <h1 id="hero-heading">
               Good games
               <br />
@@ -39,25 +44,6 @@ export default function Home() {
                 </svg>
               </span>
             </h1>
-            <p className="hero-description">
-              Your people. Your game. Your kind of pitch.
-              <br className="desktop-break" /> Find and book a football turf,
-              without the back-and-forth.
-            </p>
-            <div className="hero-actions">
-              <Link href="/home" className="button button-green">
-                Find a pitch{" "}
-              </Link>
-              <a className="text-link" href="#owners">
-                Own a turf? Let’s talk{" "}
-              </a>
-            </div>
-            <div className="hero-footnote">
-              <span className="mini-ball" aria-hidden="true">
-                ✳
-              </span>{" "}
-              For the love of the game. And the people who play it.
-            </div>
           </div>
           <div
             className="hero-art"
@@ -143,7 +129,7 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <div className="game-strip wrap">
+        {/* <div className="game-strip wrap">
           <span>More football. Less friction.</span>
           <div>
             <span>5-a-side</span>
@@ -153,90 +139,74 @@ export default function Home() {
             <span>11-a-side</span>
           </div>
           <span>One place to make it happen. </span>
-        </div>
+        </div> */}
+
+
+        
         <section
           id="players"
-          className="players-section wrap section-space"
+          className="audience-section audience-players wrap"
           data-reveal
         >
-          <div className="section-heading">
-            <p className="eyebrow">FOR THE PLAYERS</p>
+          <div className="audience-copy">
+            <p className="audience-eyebrow players-eyebrow">
+              <span className="audience-eyebrow-dot" aria-hidden="true" />
+              FOR THE PLAYERS
+            </p>
             <h2>
               The group chat has plans.
               <br />
-              Make them happen.
+              <span>Make them happen.</span>
             </h2>
-          </div>
-          <div className="player-content">
             <p>
               No more calling around or chasing a reply. Find a pitch that fits
               your crew, pick your time, and get back to the good part.
             </p>
-            <Link href="/home" className="text-link">
-              Find your next pitch{" "}
+            <Link href="/home" className="button button-white">
+              Find your next pitch <span aria-hidden="true">→</span>
             </Link>
-            <div className="feature-pills">
-              <span>Find your local turf</span>
-              <span>Pick your time</span>
-              <span>Bring your team</span>
-            </div>
           </div>
-        </section>
-        <section id="how-it-works" className="how-section wrap" data-reveal>
-          <div className="steps-label">
-            <span className="eyebrow">HOW IT WORKS</span>
-            <span>Three steps. One good game.</span>
-          </div>
-          <div className="steps">
+          <div className="audience-details">
             <article>
-              <span className="step-number">01</span>
-              <h3>Find your ground.</h3>
-              <p>
-                Explore football turfs by location and the way you like to play.
-              </p>
+              <span>01</span>
+              <div>
+                <h3>Find your local turf.</h3>
+                <p>
+                  Browse vetted pitches near you by format, surface, and amenities with zero guesswork.
+                </p>
+              </div>
             </article>
             <article>
-              <span className="step-number">02</span>
-              <h3>Make it a date.</h3>
-              <p>Choose an available slot that works for you and your team.</p>
+              <span>02</span>
+              <div>
+                <h3>Pick your time.</h3>
+                <p>
+                  Check real-time slot availability and reserve your spot in seconds.
+                </p>
+              </div>
             </article>
             <article>
-              <span className="step-number">03</span>
-              <h3>Just bring your game.</h3>
-              <p>
-                Pitch sorted. Team assembled. All that’s left is the football.
-              </p>
-            </article>
-          </div>
-          <div className="steps-label">
-            <span className="eyebrow">HOW IT WORKS</span>
-            <span>Three steps. One good game.</span>
-          </div>
-          <div className="steps">
-            <article>
-              <span className="step-number">01</span>
-              <h3>Find your ground.</h3>
-              <p>
-                Explore football turfs by location and the way you like to play.
-              </p>
-            </article>
-            <article>
-              <span className="step-number">02</span>
-              <h3>Make it a date.</h3>
-              <p>Choose an available slot that works for you and your team.</p>
-            </article>
-            <article>
-              <span className="step-number">03</span>
-              <h3>Just bring your game.</h3>
-              <p>
-                Pitch sorted. Team assembled. All that’s left is the football.
-              </p>
+              <span>03</span>
+              <div>
+                <h3>Bring your team.</h3>
+                <p>
+                  Share fixture details with your crew, lace up your boots, and kick off on time.
+                </p>
+              </div>
             </article>
           </div>
         </section>
-        <section id="owners" className="owner-section wrap" data-reveal>
-          <div className="owner-copy">
-            <p className="eyebrow">FOR THE TURF OWNERS</p>
+
+        <section
+          id="owners"
+          className="audience-section audience-owners wrap"
+          data-reveal
+        >
+          <div className="audience-copy">
+            <p className="audience-eyebrow owners-eyebrow">
+              <span className="audience-eyebrow-dot" aria-hidden="true" />
+              FOR THE TURF OWNERS
+            </p>
             <h2>
               Your turf.
               <br />
@@ -246,14 +216,14 @@ export default function Home() {
             </h2>
             <p>
               Fill your pitch, not your to-do list. Give your turf a home on
-              TurfZone and keep your availability, bookings, and business in
-              one place.
+              Turfr and keep your availability, bookings, and business in one
+              place.
             </p>
-            <ActionButton kind="owner" className="button button-lime">
-              List your turf{" "}
+            <ActionButton kind="owner" className="button button-white">
+              List your turf <span aria-hidden="true">→</span>
             </ActionButton>
           </div>
-          <div className="owner-details">
+          <div className="audience-details">
             <article>
               <span>01</span>
               <div>
@@ -286,22 +256,20 @@ export default function Home() {
             </article>
           </div>
         </section>
-        <section className="closing wrap" data-reveal>
+
+
+
+        {/* <section className="closing wrap" data-reveal>
           <p className="eyebrow">THERE’S ALWAYS ROOM FOR ONE MORE GAME.</p>
           <h2>See you on the pitch.</h2>
           <Link href="/home" className="button button-green">
             Let’s play{" "}
           </Link>
-        </section>
+        </section> */}
       </main>
       <footer className="site-footer wrap">
         <Brand />
-        <span>© {new Date().getFullYear()} TurfZone</span>
-        <a href="#">Back to top ↑</a>
-      </footer>
-      <footer className="site-footer wrap">
-        <Brand />
-        <span>© {new Date().getFullYear()} TurfZone</span>
+        <span>© {new Date().getFullYear()} Turfr</span>
         <a href="#">Back to top ↑</a>
       </footer>
     </>
