@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { login, register } from "../lib/auth";
 import { toast } from "../lib/toast";
 
 export function AuthForm({ mode }: { mode: "login" | "signup" }) {
   const router = useRouter();
-  const searchParams = useSearchParams();
+  //const searchParams = useSearchParams();
   const isSignup = mode === "signup";
 
   // Form field state
@@ -22,7 +22,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
   const [errorMessage, setErrorMessage] = useState("");
   const [successMessage, setSuccessMessage] = useState("");
 
-  const callbackUrl = searchParams.get("callbackUrl") || "/";
+  //const callbackUrl = searchParams.get("callbackUrl") || "/";
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -49,11 +49,11 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         const displayName =
           result.data?.user?.full_name || fullName.trim() || "player";
         const welcomeText = `Welcome to Turfr, ${displayName}!`;
-        setSuccessMessage("Account created successfully! Taking you to the game...");
+        setSuccessMessage("Account created successfully!");
         toast.success(welcomeText);
 
         setTimeout(() => {
-          router.push(callbackUrl);
+          router.push("/home");
           router.refresh();
         }, 700);
       } else {
@@ -72,11 +72,11 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         const welcomeText = result.data.user?.full_name
           ? `Welcome back, ${result.data.user.full_name}!`
           : "Welcome back!";
-        setSuccessMessage("Signed in successfully! Heading to your pitch...");
+        setSuccessMessage("Signed in successfully!");
         toast.success(welcomeText);
 
         setTimeout(() => {
-          router.push(callbackUrl);
+          router.push("/home");
           router.refresh();
         }, 600);
       }
